@@ -1,0 +1,20 @@
+.DS_Store
+# Virtual environments
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data
+data/raw/
+data/processed/
+
+# Results / figures can be regenerated
+results/
+
+# VS Code settings are optional
+.vscode/
